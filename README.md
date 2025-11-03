@@ -1,0 +1,1 @@
+orena-bot/ │ ├── index.js # main server entry ├── config.js # environment config ├── package.json ├── utils/ │ ├── whatsapp.js # WhatsApp API message functions │ ├── razorpay.js # Razorpay payment link generation │ └── courses.js # sample course list └── .env # secrets and tokens
