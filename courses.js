@@ -1,0 +1,22 @@
+export const courses = [
+  { id: 1, name: "Full Stack Web Development", fee: 4999 },
+  { id: 2, name: "Data Science Bootcamp", fee: 6999 },
+  { id: 3, name: "AI & ML Fundamentals", fee: 7999 },
+  { id: 4, name: "Cybersecurity Essentials", fee: 5999 },
+  { id: 5, name: "Cloud Computing with AWS", fee: 7499 },
+  { id: 6, name: "Python for Beginners", fee: 3999 },
+  { id: 7, name: "Java Programming Mastery", fee: 4999 },
+  { id: 8, name: "UI/UX Design & Prototyping", fee: 4499 },
+  { id: 9, name: "Mobile App Development (Flutter)", fee: 6499 },
+  { id: 10, name: "Digital Marketing Fundamentals", fee: 3499 },
+  { id: 11, name: "DevOps & CI/CD with Docker & Kubernetes", fee: 8999 },
+  { id: 12, name: "Blockchain & Web3 Foundations", fee: 9999 },
+  { id: 13, name: "Machine Learning with Python", fee: 8499 },
+  { id: 14, name: "Advanced Excel & Data Visualization", fee: 2999 },
+  { id: 15, name: "Power BI for Business Analytics", fee: 4499 },
+  { id: 16, name: "React.js Frontend Development", fee: 5999 },
+  { id: 17, name: "Node.js & Express.js Backend Development", fee: 5999 },
+  { id: 18, name: "Graphic Design with Adobe Suite", fee: 3999 },
+  { id: 19, name: "Ethical Hacking & Penetration Testing", fee: 8999 },
+  { id: 20, name: "Cloud Architecture & Infrastructure", fee: 9999 }
+];
